@@ -1,0 +1,482 @@
+[
+  {
+    "id": 3,
+    "nombre": "Dark Magician",
+    "imagen": "https://images.ygoprodeck.com/images/cards/46986414.jpg",
+    "precio": 1800,
+    "juego": "yugioh",
+    "stock": 5
+  },
+  {
+    "id": 7,
+    "nombre": "Blue-Eyes White Dragon",
+    "imagen": "https://images.ygoprodeck.com/images/cards/89631139.jpg",
+    "precio": 2500,
+    "juego": "yugioh",
+    "stock": 4
+  },
+  {
+    "id": 10,
+    "nombre": "Adio",
+    "imagen": "/onepiece/Adio.jpg",
+    "precio": 1600,
+    "juego": "onepiece",
+    "stock": 8
+  },
+  {
+    "id": 11,
+    "nombre": "Ain",
+    "imagen": "/onepiece/Ain.JPEG",
+    "precio": 1700,
+    "juego": "onepiece",
+    "stock": 7
+  },
+  {
+    "id": 12,
+    "nombre": "Aladine",
+    "imagen": "/onepiece/Aladine.jpg",
+    "precio": 1800,
+    "juego": "onepiece",
+    "stock": 5
+  },
+  {
+    "id": 13,
+    "nombre": "All-Hunt Grount",
+    "imagen": "/onepiece/All-Hunt%20Grount.jpg",
+    "precio": 1900,
+    "juego": "onepiece",
+    "stock": 4
+  },
+  {
+    "id": 14,
+    "nombre": "Ama no Murakumo Sword",
+    "imagen": "/onepiece/Ama%20no%20Murakumo%20Sword.JPG",
+    "precio": 2000,
+    "juego": "onepiece",
+    "stock": 5
+  },
+  {
+    "id": 15,
+    "nombre": "Antlerkov",
+    "imagen": "/onepiece/Antlerkov.jpg",
+    "precio": 1600,
+    "juego": "onepiece",
+    "stock": 7
+  },
+  {
+    "id": 16,
+    "nombre": "Arlong",
+    "imagen": "/onepiece/Arlong.JPG",
+    "precio": 1400,
+    "juego": "onepiece",
+    "stock": 6
+  },
+  {
+    "id": 17,
+    "nombre": "Gloriosa (grandma Nyon)",
+    "imagen": "/onepiece/Gloriosa%20(grandma%20Nyon).jpg",
+    "precio": 1700,
+    "juego": "onepiece",
+    "stock": 5
+  },
+  {
+    "id": 18,
+    "nombre": "Little Oars Jr.",
+    "imagen": "/onepiece/LittleOars%20Jr..jpg",
+    "precio": 1800,
+    "juego": "onepiece",
+    "stock": 4
+  },
+  {
+    "id": 19,
+    "nombre": "Mr.3 (Galdino)",
+    "imagen": "/onepiece/Mr.3%20(Galdino).jpg",
+    "precio": 1500,
+    "juego": "onepiece",
+    "stock": 6
+  },
+  {
+    "id": 20,
+    "nombre": "Otama",
+    "imagen": "/onepiece/Otama.jpg",
+    "precio": 1300,
+    "juego": "onepiece",
+    "stock": 9
+  },
+  {
+    "id": 21,
+    "nombre": "Zehahahahaha!",
+    "imagen": "/onepiece/Zehahahahaha!.jpg",
+    "precio": 1700,
+    "juego": "onepiece",
+    "stock": 5
+  },
+  {
+    "id": 22,
+    "nombre": "Zeus",
+    "imagen": "/onepiece/Zeus.jpg",
+    "precio": 2200,
+    "juego": "onepiece",
+    "stock": 3
+  },
+  {
+    "id": 23,
+    "nombre": "Zoro-Juurou",
+    "imagen": "/onepiece/Zoro-Juurou.jpg",
+    "precio": 2300,
+    "juego": "onepiece",
+    "stock": 4
+  },
+  {
+    "id": 24,
+    "nombre": "Bulbasaur 151",
+    "imagen": "/pokemon/Bulbasaur%20151.jpg",
+    "precio": 900,
+    "juego": "pokemon",
+    "stock": 10
+  },
+  {
+    "id": 25,
+    "nombre": "Bulbasaur Corona Austral",
+    "imagen": "/pokemon/Bulbasaur%20Corona%20Austral.jpg",
+    "precio": 1000,
+    "juego": "pokemon",
+    "stock": 8
+  },
+  {
+    "id": 26,
+    "nombre": "Bulbasaur Megaevolución Cartas Promo",
+    "imagen": "/pokemon/Bulbasaur%20Megaevoluci%C3%B3n%20Cartas%20Promo.jpg",
+    "precio": 1100,
+    "juego": "pokemon",
+    "stock": 6
+  },
+  {
+    "id": 27,
+    "nombre": "Charizard V",
+    "imagen": "/pokemon/Charizard%20V.jpg",
+    "precio": 2400,
+    "juego": "pokemon",
+    "stock": 5
+  },
+  {
+    "id": 28,
+    "nombre": "Charizard ex",
+    "imagen": "/pokemon/Charizard%20ex.jpg",
+    "precio": 2300,
+    "juego": "pokemon",
+    "stock": 5
+  },
+  {
+    "id": 29,
+    "nombre": "Donphan HeartGold SoulSilver",
+    "imagen": "/pokemon/Donphan%20HeartGold%20SolulSilver.jpg",
+    "precio": 1400,
+    "juego": "pokemon",
+    "stock": 7
+  },
+  {
+    "id": 30,
+    "nombre": "Donphan Negro y Blanco Tormenta Plasma",
+    "imagen": "/pokemon/Donphan%20Negro%20y%20Blanco%20Tormenta%20Plasma.jpg",
+    "precio": 1500,
+    "juego": "pokemon",
+    "stock": 6
+  },
+  {
+    "id": 31,
+    "nombre": "Donphan Voltaje Vivido",
+    "imagen": "/pokemon/Donphan%20Voltaje%20Vivido.jpg",
+    "precio": 1500,
+    "juego": "pokemon",
+    "stock": 6
+  },
+  {
+    "id": 32,
+    "nombre": "Gengar Diamante y Perla",
+    "imagen": "/pokemon/Gengar%20Diamante%20y%20Perla.jpg",
+    "precio": 1300,
+    "juego": "pokemon",
+    "stock": 8
+  },
+  {
+    "id": 33,
+    "nombre": "Gengar Reinado Escalofriante",
+    "imagen": "/pokemon/Gengar%20Reinado%20Escalofriante.jpg",
+    "precio": 1400,
+    "juego": "pokemon",
+    "stock": 7
+  },
+  {
+    "id": 34,
+    "nombre": "Mega Charizard-X ex",
+    "imagen": "/pokemon/Mega%20Charizard-X%20ex.jpg",
+    "precio": 2700,
+    "juego": "pokemon",
+    "stock": 4
+  },
+  {
+    "id": 35,
+    "nombre": "Mega Gengar ex",
+    "imagen": "/pokemon/Mega%20Gengar%20ex.jpg",
+    "precio": 2200,
+    "juego": "pokemon",
+    "stock": 4
+  },
+  {
+    "id": 36,
+    "nombre": "Pikachu Celebraciones",
+    "imagen": "/pokemon/Pikachu%20Celebraciones.jpg",
+    "precio": 1200,
+    "juego": "pokemon",
+    "stock": 10
+  },
+  {
+    "id": 37,
+    "nombre": "Pikachu Tempestad Plateada",
+    "imagen": "/pokemon/Pikachu%20Tempestad%20Plateada.jpg",
+    "precio": 1250,
+    "juego": "pokemon",
+    "stock": 9
+  },
+  {
+    "id": 38,
+    "nombre": "Pikachu VMAX",
+    "imagen": "/pokemon/Pikachu%20VMAX.jpg",
+    "precio": 1350,
+    "juego": "pokemon",
+    "stock": 7
+  },
+  {
+    "id": 39,
+    "nombre": "Ally Of Justice Rudra",
+    "imagen": "/yugioh/Ally%20Of%20Justice%20Rudra.jpg",
+    "precio": 1800,
+    "juego": "yugioh",
+    "stock": 6
+  },
+  {
+    "id": 40,
+    "nombre": "Ancient Warriors Oath - Double Dragon Lords",
+    "imagen": "/yugioh/Ancient%20Warriors%20Oath%20-%20Double%20Dragon%20Lords.jpg",
+    "precio": 1750,
+    "juego": "yugioh",
+    "stock": 6
+  },
+  {
+    "id": 41,
+    "nombre": "Angel of Blue Tears",
+    "imagen": "/yugioh/Angel%20of%20Blue%20Tears.jpg",
+    "precio": 1700,
+    "juego": "yugioh",
+    "stock": 7
+  },
+  {
+    "id": 42,
+    "nombre": "Double Hooking",
+    "imagen": "/yugioh/Double%20Hooking.jpg",
+    "precio": 1600,
+    "juego": "yugioh",
+    "stock": 8
+  },
+  {
+    "id": 43,
+    "nombre": "Fluffal Bear",
+    "imagen": "/yugioh/Fluffal%20Bear.jpg",
+    "precio": 1550,
+    "juego": "yugioh",
+    "stock": 7
+  },
+  {
+    "id": 44,
+    "nombre": "Goggle Golem",
+    "imagen": "/yugioh/Goggle%20Golem.jpg",
+    "precio": 1650,
+    "juego": "yugioh",
+    "stock": 6
+  },
+  {
+    "id": 45,
+    "nombre": "Hieratic Seal of Supremacy",
+    "imagen": "/yugioh/Hieratic%20Seal%20of%20Supremacy.jpg",
+    "precio": 1850,
+    "juego": "yugioh",
+    "stock": 5
+  },
+  {
+    "id": 46,
+    "nombre": "Legendary Black Belt",
+    "imagen": "/yugioh/Legendary%20Black%20Belt.jpg",
+    "precio": 1700,
+    "juego": "yugioh",
+    "stock": 6
+  },
+  {
+    "id": 47,
+    "nombre": "Lyna The Light Charmer, Lustrous",
+    "imagen": "/yugioh/Lyna%20The%20Light%20Charmer,%20Lustrous.jpg",
+    "precio": 1750,
+    "juego": "yugioh",
+    "stock": 6
+  },
+  {
+    "id": 48,
+    "nombre": "Money Money King",
+    "imagen": "/yugioh/Money%20Money%20King.jpg",
+    "precio": 1600,
+    "juego": "yugioh",
+    "stock": 8
+  },
+  {
+    "id": 49,
+    "nombre": "Rescue Ferret",
+    "imagen": "/yugioh/Rescue%20Ferret.jpg",
+    "precio": 1500,
+    "juego": "yugioh",
+    "stock": 8
+  },
+  {
+    "id": 50,
+    "nombre": "Solfachord Elegance",
+    "imagen": "/yugioh/Solfachord%20Elegance.jpg",
+    "precio": 1500,
+    "juego": "yugioh",
+    "stock": 7
+  },
+  {
+    "id": 51,
+    "nombre": "Thelematech Clatis",
+    "imagen": "/yugioh/Thelematech%20Clatis.jpg",
+    "precio": 1650,
+    "juego": "yugioh",
+    "stock": 6
+  },
+  {
+    "id": 52,
+    "nombre": "Toy Soldier",
+    "imagen": "/yugioh/Toy%20Soldier.jpg",
+    "precio": 1450,
+    "juego": "yugioh",
+    "stock": 8
+  },
+  {
+    "id": 53,
+    "nombre": "Vortex The Whirlwind",
+    "imagen": "/yugioh/Vortex%20The%20Whirlwind.jpg",
+    "precio": 1680,
+    "juego": "yugioh",
+    "stock": 7
+  },
+  {
+    "id": 54,
+    "nombre": "Abzan Falconer",
+    "imagen": "/magic/Abzan%20Falconer.jpg",
+    "precio": 1400,
+    "juego": "magic",
+    "stock": 8
+  },
+  {
+    "id": 55,
+    "nombre": "Cackling Witch",
+    "imagen": "/magic/Cackling%20Witch.jpg",
+    "precio": 1450,
+    "juego": "magic",
+    "stock": 8
+  },
+  {
+    "id": 56,
+    "nombre": "Eldritch Evolution",
+    "imagen": "/magic/Eldritch%20Evolution.jpg",
+    "precio": 1500,
+    "juego": "magic",
+    "stock": 7
+  },
+  {
+    "id": 57,
+    "nombre": "Fabricate",
+    "imagen": "/magic/Fabricate.jpg",
+    "precio": 1350,
+    "juego": "magic",
+    "stock": 9
+  },
+  {
+    "id": 58,
+    "nombre": "Ingenious Leonin",
+    "imagen": "/magic/Ingenious%20Leonin.jpg",
+    "precio": 1550,
+    "juego": "magic",
+    "stock": 6
+  },
+  {
+    "id": 59,
+    "nombre": "Kindly Ancestor",
+    "imagen": "/magic/Kindly%20Ancestor.jpg",
+    "precio": 1450,
+    "juego": "magic",
+    "stock": 7
+  },
+  {
+    "id": 60,
+    "nombre": "Mazirek, Kraul Death Priest",
+    "imagen": "/magic/Mazirek,%20Kraul%20Death%20Priest.jpg",
+    "precio": 1700,
+    "juego": "magic",
+    "stock": 5
+  },
+  {
+    "id": 61,
+    "nombre": "Midnight Reaper",
+    "imagen": "/magic/Midnight%20Reaper.jpg",
+    "precio": 1500,
+    "juego": "magic",
+    "stock": 6
+  },
+  {
+    "id": 62,
+    "nombre": "Parker Luck",
+    "imagen": "/magic/Parker%20Luck.jpg",
+    "precio": 1400,
+    "juego": "magic",
+    "stock": 9
+  },
+  {
+    "id": 63,
+    "nombre": "Ranger Captain of Eos",
+    "imagen": "/magic/Ranger%20Captain%20of%20Eos.jpg",
+    "precio": 1600,
+    "juego": "magic",
+    "stock": 6
+  },
+  {
+    "id": 64,
+    "nombre": "Rosheen, Roaring Prophet",
+    "imagen": "/magic/Rosheen,%20Roaring%20Prophet.jpg",
+    "precio": 1700,
+    "juego": "magic",
+    "stock": 5
+  },
+  {
+    "id": 65,
+    "nombre": "Seal from Existence",
+    "imagen": "/magic/Seal%20from%20Existence.jpg",
+    "precio": 1550,
+    "juego": "magic",
+    "stock": 7
+  },
+  {
+    "id": 66,
+    "nombre": "Vesuvan Drifter",
+    "imagen": "/magic/Vesuvan%20Drifter.jpg",
+    "precio": 1500,
+    "juego": "magic",
+    "stock": 7
+  },
+  {
+    "id": 67,
+    "nombre": "Worship",
+    "imagen": "/magic/Worship.jpg",
+    "precio": 1600,
+    "juego": "magic",
+    "stock": 6
+  }
+]
